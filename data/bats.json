@@ -1,0 +1,1538 @@
+[
+  {
+    "id": 1,
+    "latinName": "Ametrida centurio",
+    "commonName": "Little White-shouldered Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ametrida_centurio.jpeg/500px-Ametrida_centurio.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 2,
+    "latinName": "Anoura caudifer",
+    "commonName": "Tailed Tailless Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Anoura_caudifer_164090981.jpg/500px-Anoura_caudifer_164090981.jpg",
+    "imageAttribution": "Carlos Henrique Russi, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 3,
+    "latinName": "Anoura geoffroyi",
+    "commonName": "Geoffroy's Tailless Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Intro_wide_polls_intro_vertebrate_species_3.jpg",
+    "imageAttribution": "NBII, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 4,
+    "latinName": "Artibeus anderseni",
+    "commonName": "Andersen’s Fruit-eating Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 5,
+    "latinName": "Artibeus cinereus",
+    "commonName": "Gervais’s Fruit-eating Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Artibeus_cinereus_tenda.jpg/500px-Artibeus_cinereus_tenda.jpg",
+    "imageAttribution": "Desmodus, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 6,
+    "latinName": "Artibeus concolor",
+    "commonName": "Brown Fruit-eating Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Naturalis_Biodiversity_Center_-_ZMA.MAM.9208.b_ven_-_Artibeus_concolor_Peters%2C_1865_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_ZMA.MAM.9208.b_ven_-_Artibeus_concolor_Peters%2C_1865_-_skin.jpeg",
+    "imageAttribution": "Peters, 1865, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 7,
+    "latinName": "Artibeus fimbriatus",
+    "commonName": "Fringed Fruit-eating Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Artibeus_fimbriatus_263803160_%28cropped%29.jpg/500px-Artibeus_fimbriatus_263803160_%28cropped%29.jpg",
+    "imageAttribution": "Carlos Henrique Russi, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 8,
+    "latinName": "Artibeus gnomus",
+    "commonName": "Dwarf Fruit-eating Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Artibeusfamilia.jpg/500px-Artibeusfamilia.jpg",
+    "imageAttribution": "Desmodus, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 9,
+    "latinName": "Artibeus jamaicensis",
+    "commonName": "Jamaican fruit-eating bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Artibeus_jamaicensis_255695247.jpg/500px-Artibeus_jamaicensis_255695247.jpg",
+    "imageAttribution": "Juan Cruzado Cortés, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 10,
+    "latinName": "Artibeus lituratus",
+    "commonName": "Great Fruit-eating Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Artibeus_lituratus_247969524.jpg/500px-Artibeus_lituratus_247969524.jpg",
+    "imageAttribution": "Juan Cruzado Cortés, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 11,
+    "latinName": "Artibeus obscurus",
+    "commonName": "Dark Fruit-eating Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Phyllostoma_obscurum.jpg",
+    "imageAttribution": "Johann Christian Daniel von Schreber, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 12,
+    "latinName": "Artibeus planirostris",
+    "commonName": "Flat-faced Fruit-eating Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Artibeus_planirostris_246584062.jpg/500px-Artibeus_planirostris_246584062.jpg",
+    "imageAttribution": "Hugo Hulsberg, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 13,
+    "latinName": "Carollia benkeithi",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 14,
+    "latinName": "Carollia brevicauda",
+    "commonName": "Silky short-tailed bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Carollia_brevicauda.jpg/500px-Carollia_brevicauda.jpg",
+    "imageAttribution": "Diego Lizcano, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+    "id": 15,
+    "latinName": "Carollia castanea",
+    "commonName": "Chestnut Short-tailed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Chestnut_short-tailed_bat.jpg/500px-Chestnut_short-tailed_bat.jpg",
+    "imageAttribution": "Kai Medina (Mk170101), CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 16,
+    "latinName": "Carollia perspicillata",
+    "commonName": "Seba's Short-tailed Bat hiolt",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Seba%27s_Short-tailed_Bats_%28Carollia_perspicillata%29_group_roosting_in_old_building_..._%2827616205553%29.jpg/500px-Seba%27s_Short-tailed_Bats_%28Carollia_perspicillata%29_group_roosting_in_old_building_..._%2827616205553%29.jpg",
+    "imageAttribution": "Bernard DUPONT from FRANCE, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  {
+    "id": 17,
+    "latinName": "Centronycteris maximiliani",
+    "commonName": "Common Shaggy Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Naturalis_Biodiversity_Center_-_RMNH.MAM.12111.b_dor_-_Centronycteris_maximiliani_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.12111.b_dor_-_Centronycteris_maximiliani_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 18,
+    "latinName": "Chiroderma doriae",
+    "commonName": "Brazilian Big-eyed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Chiroderma_doriae.jpg/500px-Chiroderma_doriae.jpg",
+    "imageAttribution": "Guilherme Garbino, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 19,
+    "latinName": "Chiroderma trinitatum",
+    "commonName": "Little Big-eyed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Chiroderma_trinitatum_Peru.jpg/500px-Chiroderma_trinitatum_Peru.jpg",
+    "imageAttribution": "Guilherme Garbino, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 20,
+    "latinName": "Chiroderma villosum",
+    "commonName": "Hairy Big-eyed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Chiroderma_villosum_in_Peru.jpg/500px-Chiroderma_villosum_in_Peru.jpg",
+    "imageAttribution": "Guilherme Garbino, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 21,
+    "latinName": "Chiroderma vizottoi",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 22,
+    "latinName": "Choeroniscus minor",
+    "commonName": "Lesser Long-tailed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 23,
+    "latinName": "Chrotopterus auritus",
+    "commonName": "Big-eared Wooly Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Chrotopterus_auritus_450234952.jpg/500px-Chrotopterus_auritus_450234952.jpg",
+    "imageAttribution": "Alessandher Piva, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 24,
+    "latinName": "Cormura brevirostris",
+    "commonName": "Chestnut Sac-winged Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Naturalis_Biodiversity_Center_-_RMNH.MAM.24346.b_ven_-_Cormura_brevirostris_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.24346.b_ven_-_Cormura_brevirostris_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 25,
+    "latinName": "Cynomops abrasus",
+    "commonName": "Cinnamon Dog-faced Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Naturalis_Biodiversity_Center_-_RMNH.MAM.30151.b_ven_-_Cynomops_abrasus_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.30151.b_ven_-_Cynomops_abrasus_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 26,
+    "latinName": "Cynomops greenhalli",
+    "commonName": "Greenhall's Dog-faced Bat",
+    "family": "Molossidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 27,
+    "latinName": "Cynomops milleri",
+    "commonName": "",
+    "family": "Molossidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 28,
+    "latinName": "Cynomops paranus",
+    "commonName": "Brown Dog-faced Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Naturalis_Biodiversity_Center_-_RMNH.MAM.25434.b_ven_-_Cynomops_paranus_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.25434.b_ven_-_Cynomops_paranus_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 29,
+    "latinName": "Cynomops planirostris",
+    "commonName": "Southern Dog-faced Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Cynomops_planirostris_skull.jpg/500px-Cynomops_planirostris_skull.jpg",
+    "imageAttribution": "Gerrit Smith Miller, Jr., Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 30,
+    "latinName": "Cyttarops alecto",
+    "commonName": "Short-eared Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Cyttarops_alecto_260061585.jpg/500px-Cyttarops_alecto_260061585.jpg",
+    "imageAttribution": "Annette Herz, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 31,
+    "latinName": "Dermanura anderseni",
+    "commonName": "Andersen's fruit-eating bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 32,
+    "latinName": "Dermanura cinerea",
+    "commonName": "Gervais's fruit-eating bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Artibeus_cinereus_tenda.jpg/500px-Artibeus_cinereus_tenda.jpg",
+    "imageAttribution": "Desmodus, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 33,
+    "latinName": "Dermanura glauca",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Dermanura_quadrivittatum.jpg",
+    "imageAttribution": "Daniel Giraud Elliot, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 34,
+    "latinName": "Dermanura gnomus",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Artibeusfamilia.jpg/500px-Artibeusfamilia.jpg",
+    "imageAttribution": "Desmodus, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 35,
+    "latinName": "Dermanura phaeotis",
+    "commonName": "Pygmy fruit-eating bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Artibeus_phaeotis.jpg/500px-Artibeus_phaeotis.jpg",
+    "imageAttribution": "Karin Schneeberger alias Felineora, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 36,
+    "latinName": "Desmodus rotundus",
+    "commonName": "Vampire Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Desmo-boden.tif/lossy-page1-500px-Desmo-boden.tif.jpg",
+    "imageAttribution": "Uwe Schmidt, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 37,
+    "latinName": "Diaemus youngi",
+    "commonName": "White-winged Vampire Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Dyoungi.jpg/500px-Dyoungi.jpg",
+    "imageAttribution": "The original uploader was Gcarter2 at English Wikipedia., CC BY-SA 2.5, via Wikimedia Commons"
+  },
+  {
+    "id": 38,
+    "latinName": "Diclidurus albus",
+    "commonName": "Northern Ghost Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/P1070111-Northern-Ghost-Bat-%28diclidurus-albus%29.jpg/500px-P1070111-Northern-Ghost-Bat-%28diclidurus-albus%29.jpg",
+    "imageAttribution": "Michael Autumn, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 39,
+    "latinName": "Diclidurus ingens",
+    "commonName": "Greater Ghost Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 40,
+    "latinName": "Diclidurus isabellus",
+    "commonName": "Isabelle’s Ghost Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 41,
+    "latinName": "Diclidurus scutatus",
+    "commonName": "Lesser Ghost Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Naturalis_Biodiversity_Center_-_RMNH.MAM.18004_dor_-_Diclidurus_scutatus_-_skeleton_%28whole%29.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.18004_dor_-_Diclidurus_scutatus_-_skeleton_%28whole%29.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 42,
+    "latinName": "Diphylla ecaudata",
+    "commonName": "Hairy-legged Vampire Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Hairyvampireskull.jpg",
+    "imageAttribution": "Elliot, Daniel Giraud, 1835-1915, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 43,
+    "latinName": "Dryadonycteris capixaba",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 44,
+    "latinName": "Eptesicus brasiliensis",
+    "commonName": "Brazilian Brown Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Naturalis_Biodiversity_Center_-_RMNH.MAM.24843.b_ven_-_Eptesicus_brasiliensis_melanopterus_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.24843.b_ven_-_Eptesicus_brasiliensis_melanopterus_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 45,
+    "latinName": "Eptesicus chiriquinus",
+    "commonName": "Chiriquinan Serotine",
+    "family": "Vespertilionidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 46,
+    "latinName": "Eptesicus diminutus",
+    "commonName": "Diminutive Serotine",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Diminutive_Serotine_imported_from_iNaturalist_photo_119586151_on_27_January_2022.jpg/500px-Diminutive_Serotine_imported_from_iNaturalist_photo_119586151_on_27_January_2022.jpg",
+    "imageAttribution": "no rights reserved, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 47,
+    "latinName": "Eptesicus furinalis",
+    "commonName": "Argentine Brown Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Eptesicus_furinalis.jpg/500px-Eptesicus_furinalis.jpg",
+    "imageAttribution": "Karin Schneeberger alias Felineora, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 48,
+    "latinName": "Eptesicus taddeii",
+    "commonName": "",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Eptesicus_taddeii_%2810.3897-zoologia.37.e36514%29_Figures_32%E2%80%9341_%28cropped%29.jpg",
+    "imageAttribution": "Cardoso Cláudio V, Barbosa GP, Rassy FB, Rocha VJ, Moratelli R (2020) The bat fauna (Mammalia: Chiroptera) of Carlos Botelho State Park, Atlantic Forest of Southeastern Brazil, including new distribution records for the state of São Paulo. Zoologia 37: 1-32. https://doi.org/10.3897/zoologia.37.e36514, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 49,
+    "latinName": "Eumops auripendulus",
+    "commonName": "Black Bonneted Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Naturalis_Biodiversity_Center_-_RMNH.MAM.35852.b_dor_-_Eumops_auripendulus_auripendulus_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.35852.b_dor_-_Eumops_auripendulus_auripendulus_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 50,
+    "latinName": "Eumops bonariensis",
+    "commonName": "Dwarf Bonneted Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Ejemplar_de_Eumops_bonariensis%2C_Uruguay%2C_2019.jpg/500px-Ejemplar_de_Eumops_bonariensis%2C_Uruguay%2C_2019.jpg",
+    "imageAttribution": "Enrique González, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 51,
+    "latinName": "Eumops dabbenei",
+    "commonName": "Big Bonneted Bat",
+    "family": "Molossidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 52,
+    "latinName": "Eumops delticus",
+    "commonName": "",
+    "family": "Molossidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 53,
+    "latinName": "Eumops glaucinus",
+    "commonName": "Wagner's Bonneted Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/SAM_1600.JPG/500px-SAM_1600.JPG",
+    "imageAttribution": "Thamurdock, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 54,
+    "latinName": "Eumops hansae",
+    "commonName": "Sanborn's Bonneted Bat",
+    "family": "Molossidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 55,
+    "latinName": "Eumops maurus",
+    "commonName": "Guianan Bonneted Bat",
+    "family": "Molossidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 56,
+    "latinName": "Eumops patagonicus",
+    "commonName": "Patagonian Dwarf Bonneted Bat",
+    "family": "Molossidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 57,
+    "latinName": "Eumops perotis",
+    "commonName": "Greater Bonneted Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Eumops_perotis.jpeg",
+    "imageAttribution": "M.Siders, Grand Staircase-Esclanate National Monument, Bureau of Land Management, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 58,
+    "latinName": "Eumops trumbulli",
+    "commonName": "Trumbull’s Bonneted Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Naturalis_Biodiversity_Center_-_RMNH.MAM.24789.b_dor_-_Eumops_trumbulli_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.24789.b_dor_-_Eumops_trumbulli_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 59,
+    "latinName": "Furipterus horrens",
+    "commonName": "Thumbless Bat",
+    "family": "Furipteridae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/FuripterusCaerulescensFord.jpg/500px-FuripterusCaerulescensFord.jpg",
+    "imageAttribution": "G.H.Ford, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 60,
+    "latinName": "Gardnerycteris crenelatum",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 61,
+    "latinName": "Glossophaga longirostris",
+    "commonName": "Miller's Long-tongued Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Naturalis_Biodiversity_Center_-_RMNH.MAM.12242.b_dor_-_Glossophaga_longirostris_Major_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.12242.b_dor_-_Glossophaga_longirostris_Major_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 62,
+    "latinName": "Glossophaga soricina",
+    "commonName": "Pallas's Long-tongued Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Palla%27s_long-tongued_bat.jpg/500px-Palla%27s_long-tongued_bat.jpg",
+    "imageAttribution": "Ryan Somma Visit the author's blog[1], CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  {
+    "id": 63,
+    "latinName": "Glyphonycteris behnii",
+    "commonName": "Behn's Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 64,
+    "latinName": "Glyphonycteris daviesi",
+    "commonName": "Davies's Big-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Glyphonycteris_daviesi_165463234.jpg/500px-Glyphonycteris_daviesi_165463234.jpg",
+    "imageAttribution": "Guillaume Delaitre, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 65,
+    "latinName": "Glyphonycteris sylvestris",
+    "commonName": "Tri-colored Big-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Glyphonycteris_sylvestris.jpg/500px-Glyphonycteris_sylvestris.jpg",
+    "imageAttribution": "Cardoso Cláudio V, Barbosa GP, Rassy FB, Rocha VJ, Moratelli R (2020) The bat fauna (Mammalia: Chiroptera) of Carlos Botelho State Park, Atlantic Forest of Southeastern Brazil, including new distribution records for the state of São Paulo. Zoologia 37: 1-32. https://doi.org/10.3897/zoologia.37.e36514, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 66,
+    "latinName": "Histiotus alienus",
+    "commonName": "Strange Big-eared Brown Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 67,
+    "latinName": "Histiotus laephotis",
+    "commonName": "Thomas's Big-eared Brown Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Histiotus_laephotis_1150264.jpg/500px-Histiotus_laephotis_1150264.jpg",
+    "imageAttribution": "Gonzalo Ossa Gomez, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 68,
+    "latinName": "Histiotus velatus",
+    "commonName": "Tropical Big-eared Brown Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Plecotus_velatus.jpg",
+    "imageAttribution": "Johann Christian Daniel von Schreber, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 69,
+    "latinName": "Hsunycteris thomasi",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Naturalis_Biodiversity_Center_-_RMNH.MAM.17347.b_dor_-_Lonchophylla_thomasi_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.17347.b_dor_-_Lonchophylla_thomasi_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 70,
+    "latinName": "Lampronycteris brachyotis",
+    "commonName": "Orange-throated Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Lampronycteris_brachyotis.jpg/500px-Lampronycteris_brachyotis.jpg",
+    "imageAttribution": "Cardoso Cláudio V, Barbosa GP, Rassy FB, Rocha VJ, Moratelli R (2020) The bat fauna (Mammalia: Chiroptera) of Carlos Botelho State Park, Atlantic Forest of Southeastern Brazil, including new distribution records for the state of São Paulo. Zoologia 37: 1-32. https://doi.org/10.3897/zoologia.37.e36514, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 71,
+    "latinName": "Lasiurus borealis",
+    "commonName": "Eastern red bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/C-red-bat.jpg/500px-C-red-bat.jpg",
+    "imageAttribution": "USGS, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 72,
+    "latinName": "Lasiurus castaneus",
+    "commonName": "Tacarcuna Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 73,
+    "latinName": "Lasiurus cinereus",
+    "commonName": "Hoary Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Lasiurus_cinereus_303866764.jpg/500px-Lasiurus_cinereus_303866764.jpg",
+    "imageAttribution": "Hila Taylor, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 74,
+    "latinName": "Lasiurus ebenus",
+    "commonName": "Blackish Red Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Lasiurus_ebenus.jpg",
+    "imageAttribution": "Cardoso Cláudio V, Barbosa GP, Rassy FB, Rocha VJ, Moratelli R (2020) The bat fauna (Mammalia: Chiroptera) of Carlos Botelho State Park, Atlantic Forest of Southeastern Brazil, including new distribution records for the state of São Paulo. Zoologia 37: 1-32. https://doi.org/10.3897/zoologia.37.e36514, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 75,
+    "latinName": "Lasiurus ega",
+    "commonName": "Southern Yellow Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Naturalis_Biodiversity_Center_-_RMNH.MAM.17371.b_ven_-_lasiurus_Ega_Ega_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.17371.b_ven_-_lasiurus_Ega_Ega_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 76,
+    "latinName": "Lasiurus egregius",
+    "commonName": "Big Red Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 77,
+    "latinName": "Lasiurus salinae",
+    "commonName": "Saline Red Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 78,
+    "latinName": "Lichonycteris degener",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 79,
+    "latinName": "Lichonycteris obscura",
+    "commonName": "Dark Long-tongued Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Lichonycteris_obscurus.jpg",
+    "imageAttribution": "Daniel Giraud Elliot, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 80,
+    "latinName": "Lionycteris spurrelli",
+    "commonName": "Chestnut Long-tongued Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Chestnut_long-tongued_bat_imported_from_iNaturalist_photo_165474909_on_12_January_2023.jpg/500px-Chestnut_long-tongued_bat_imported_from_iNaturalist_photo_165474909_on_12_January_2023.jpg",
+    "imageAttribution": "(c) Guillaume Delaitre, some rights reserved (CC BY), CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 81,
+    "latinName": "Lonchophylla bokermanni",
+    "commonName": "Bokermann's Nectar Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 82,
+    "latinName": "Lonchophylla dekeyseri",
+    "commonName": "Dekeyser's Nectar Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Lonchophylla_dekeyseri_..JPG/500px-Lonchophylla_dekeyseri_..JPG",
+    "imageAttribution": "Hernanifi, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 83,
+    "latinName": "Lonchophylla mordax",
+    "commonName": "Goldman' Nectar Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Lonchophylla_mordax_em_Pilosocereus_tuberculatus_EARMLucena2007-1.png/500px-Lonchophylla_mordax_em_Pilosocereus_tuberculatus_EARMLucena2007-1.png",
+    "imageAttribution": "Emerson Antônio Rocha Melo de Lucena, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 84,
+    "latinName": "Lonchophylla peracchii",
+    "commonName": "Peracchi's nectar bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 85,
+    "latinName": "Lonchophylla thomasi",
+    "commonName": "Thomas's Nectar Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Naturalis_Biodiversity_Center_-_RMNH.MAM.17347.b_dor_-_Lonchophylla_thomasi_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.17347.b_dor_-_Lonchophylla_thomasi_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 86,
+    "latinName": "Lonchorhina aurita",
+    "commonName": "Common Sword-nosed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Lonchorhina.jpg",
+    "imageAttribution": "Unknown, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 87,
+    "latinName": "Lonchorhina inusitata",
+    "commonName": "Uncommon Sword-nosed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 88,
+    "latinName": "Lophostoma brasiliense",
+    "commonName": "Pygmy Round-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Lophostoma_brasiliense_%28Marco_Mello%29.jpg/500px-Lophostoma_brasiliense_%28Marco_Mello%29.jpg",
+    "imageAttribution": "Desmodus, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 89,
+    "latinName": "Lophostoma carrikeri",
+    "commonName": "Carriker's Round-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Lophostoma_carrikeri.jpg/500px-Lophostoma_carrikeri.jpg",
+    "imageAttribution": "Carlos Henrique Russi, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 90,
+    "latinName": "Lophostoma schulzi",
+    "commonName": "Schultz's Round-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Naturalis_Biodiversity_Center_-_RMNH.MAM.26110.b_ven_-_Lophostoma_schulzi_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.26110.b_ven_-_Lophostoma_schulzi_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 91,
+    "latinName": "Lophostoma silvicolum",
+    "commonName": "White-throated Round-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Lophostoma.jpg/500px-Lophostoma.jpg",
+    "imageAttribution": "Desmodus, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 92,
+    "latinName": "Macrophyllum macrophyllum",
+    "commonName": "Long-legged Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Macrophyllum_macrophyllum.png/500px-Macrophyllum_macrophyllum.png",
+    "imageAttribution": "Wied, Maximilian, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 93,
+    "latinName": "Mesophylla macconnelli",
+    "commonName": "Macconnell's Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Mesophylla_macconnelli.jpg/500px-Mesophylla_macconnelli.jpg",
+    "imageAttribution": "Karin Schneeberger alias Felineora, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 94,
+    "latinName": "Micronycteris brachyotis",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 95,
+    "latinName": "Micronycteris brosseti",
+    "commonName": "Brosset’s Big-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 96,
+    "latinName": "Micronycteris hirsuta",
+    "commonName": "Hairy Big-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 97,
+    "latinName": "Micronycteris megalotis",
+    "commonName": "Little Big-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Micronycteris_megalotis_illustration.jpg",
+    "imageAttribution": "Daniel Giraud Elliot, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 98,
+    "latinName": "Micronycteris microtis",
+    "commonName": "Common Big-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Micronycteris_microtis.png/500px-Micronycteris_microtis.png",
+    "imageAttribution": "Christian Ziegler, CC BY 2.5, via Wikimedia Commons"
+  },
+  {
+    "id": 99,
+    "latinName": "Micronycteris minuta",
+    "commonName": "Tiny Big-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 100,
+    "latinName": "Micronycteris nicefori",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 101,
+    "latinName": "Micronycteris sanborni",
+    "commonName": "Sanborn’s Big-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 102,
+    "latinName": "Micronycteris schmidtorum",
+    "commonName": "Schmidt’s Big-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Micronycteris_schmidtorum2.jpg/500px-Micronycteris_schmidtorum2.jpg",
+    "imageAttribution": "Cardoso Cláudio V, Barbosa GP, Rassy FB, Rocha VJ, Moratelli R (2020) The bat fauna (Mammalia: Chiroptera) of Carlos Botelho State Park, Atlantic Forest of Southeastern Brazil, including new distribution records for the state of São Paulo. Zoologia 37: 1-32. https://doi.org/10.3897/zoologia.37.e36514, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 103,
+    "latinName": "Micronycteris sylvestris",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 104,
+    "latinName": "Micronycteris yatesi",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 105,
+    "latinName": "Mimon bennettii",
+    "commonName": "Golden Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Mimon_bennettii_262565148_%28cropped%29.jpg/500px-Mimon_bennettii_262565148_%28cropped%29.jpg",
+    "imageAttribution": "André Ambrozio, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 106,
+    "latinName": "Mimon crenulatum",
+    "commonName": "Striped Hairy-nosed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Mimon_crenulatum.jpg/500px-Mimon_crenulatum.jpg",
+    "imageAttribution": "Felineora, CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 107,
+    "latinName": "Molossops mattogrossensis",
+    "commonName": "Mato Grosso Dog-faced Bat",
+    "family": "Molossidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 108,
+    "latinName": "Molossops neglectus",
+    "commonName": "Rufous Dog-faced Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Molossops_neglectus_%2810.3897-zoologia.37.e36514%29_Figures_18%E2%80%9329_%28cropped%29.jpg/500px-Molossops_neglectus_%2810.3897-zoologia.37.e36514%29_Figures_18%E2%80%9329_%28cropped%29.jpg",
+    "imageAttribution": "Cardoso Cláudio V, Barbosa GP, Rassy FB, Rocha VJ, Moratelli R (2020) The bat fauna (Mammalia: Chiroptera) of Carlos Botelho State Park, Atlantic Forest of Southeastern Brazil, including new distribution records for the state of São Paulo. Zoologia 37: 1-32. https://doi.org/10.3897/zoologia.37.e36514, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 109,
+    "latinName": "Molossops temminckii",
+    "commonName": "Dwarf Dog-faced Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Ejemplar_de_Molossops_temminckii%2C_Uruguay%2C_2018.jpg/500px-Ejemplar_de_Molossops_temminckii%2C_Uruguay%2C_2018.jpg",
+    "imageAttribution": "Enrique González, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 110,
+    "latinName": "Molossus aztecus",
+    "commonName": "Aztec Mastiff Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Molossus_aztecus.jpg/500px-Molossus_aztecus.jpg",
+    "imageAttribution": "M. H. de Saussure, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 111,
+    "latinName": "Molossus coibensis",
+    "commonName": "Coiban Mastiff Bat",
+    "family": "Molossidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 112,
+    "latinName": "Molossus molossus",
+    "commonName": "Pallas's Mastiff Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Molossus_molossus_molossus_1847.jpg/500px-Molossus_molossus_molossus_1847.jpg",
+    "imageAttribution": "in Alcide Dessalines d'Orbigny, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 113,
+    "latinName": "Molossus pretiosus",
+    "commonName": "Miller's Mastiff Bat",
+    "family": "Molossidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 114,
+    "latinName": "Molossus rufus",
+    "commonName": "Black Mastiff Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Molossus_rufus_Bat_species_%2810.3897-zoologia.37.e36514%29_Figures_32%E2%80%9341.jpg",
+    "imageAttribution": "Cardoso Cláudio V, Barbosa GP, Rassy FB, Rocha VJ, Moratelli R (2020) The bat fauna (Mammalia: Chiroptera) of Carlos Botelho State Park, Atlantic Forest of Southeastern Brazil, including new distribution records for the state of São Paulo. Zoologia 37: 1-32. https://doi.org/10.3897/zoologia.37.e36514, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 115,
+    "latinName": "Myotis albescens",
+    "commonName": "Silver-tipped Myotis",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Myotis_albescens.jpg",
+    "imageAttribution": "Johann Christian Daniel von Schreber, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 116,
+    "latinName": "Myotis dinellii",
+    "commonName": "Dinnell’s Myotis",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Dinelli%27s_Myotis_imported_from_iNaturalist_photo_156512394_on_1_February_2022.jpg/500px-Dinelli%27s_Myotis_imported_from_iNaturalist_photo_156512394_on_1_February_2022.jpg",
+    "imageAttribution": "no rights reserved, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 117,
+    "latinName": "Myotis izecksohni",
+    "commonName": "",
+    "family": "Vespertilionidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 118,
+    "latinName": "Myotis lavali",
+    "commonName": "",
+    "family": "Vespertilionidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 119,
+    "latinName": "Myotis levis",
+    "commonName": "Yellowish Myotis",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Myotis_levis.jpg",
+    "imageAttribution": "George Edward Dobson, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 120,
+    "latinName": "Myotis nigricans",
+    "commonName": "Black myotis",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Myotis_nigricans_illustration.jpg",
+    "imageAttribution": "Daniel Giraud Elliot, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 121,
+    "latinName": "Myotis riparius",
+    "commonName": "Riparian Myotis",
+    "family": "Vespertilionidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 122,
+    "latinName": "Myotis ruber",
+    "commonName": "Red Myotis",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Myotis_ruber_1847.jpg/500px-Myotis_ruber_1847.jpg",
+    "imageAttribution": "in Alcide Dessalines d'Orbigny, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 123,
+    "latinName": "Myotis simus",
+    "commonName": "Velvety Myotis",
+    "family": "Vespertilionidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 124,
+    "latinName": "Natalus espiritosantensis",
+    "commonName": "Espirito Santo Funnel-eared Bat",
+    "family": "Natalidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 125,
+    "latinName": "Neonycteris pusilla",
+    "commonName": "Least Big-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 126,
+    "latinName": "Neoplatymops mattogrossensis",
+    "commonName": "",
+    "family": "Molossidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 127,
+    "latinName": "Noctilio albiventris",
+    "commonName": "Lesser bulldog bat",
+    "family": "Noctilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Noctilio_albiventris_albiventris_1847.jpg/500px-Noctilio_albiventris_albiventris_1847.jpg",
+    "imageAttribution": "in Alcide Dessalines d'Orbigny, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 128,
+    "latinName": "Noctilio leporinus",
+    "commonName": "Fisherman Bat",
+    "family": "Noctilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Captive_Noctilio_leporinus.jpg/500px-Captive_Noctilio_leporinus.jpg",
+    "imageAttribution": "Susan Ellis, Bugwood.org, CC BY 3.0 us, via Wikimedia Commons"
+  },
+  {
+    "id": 129,
+    "latinName": "Nyctinomops aurispinosus",
+    "commonName": "Peale's Free-tailed Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Mammalogy_and_Ornithology._Mammalogy._Plate_1.jpg/500px-Mammalogy_and_Ornithology._Mammalogy._Plate_1.jpg",
+    "imageAttribution": "G. G. White (delineator),  W. H. Dougal (engraver), Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 130,
+    "latinName": "Nyctinomops laticaudatus",
+    "commonName": "Broad-eared Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/N._laticaudatus.jpg",
+    "imageAttribution": "George Edward Dobson, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 131,
+    "latinName": "Nyctinomops macrotis",
+    "commonName": "big free-tailed bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Nyctinomops_macrotus.jpeg",
+    "imageAttribution": "Unknown, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 132,
+    "latinName": "Peropteryx kappleri",
+    "commonName": "Greater Dog-like Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Peropteryx_kappleri.jpeg/500px-Peropteryx_kappleri.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 133,
+    "latinName": "Peropteryx leucoptera",
+    "commonName": "White-winged Dog-like Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 134,
+    "latinName": "Peropteryx macrotis",
+    "commonName": "Lesser Dog-like Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Emballonura_canina.jpg/500px-Emballonura_canina.jpg",
+    "imageAttribution": "Johann Christian Daniel von Schreber, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 135,
+    "latinName": "Peropteryx pallidoptera",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 136,
+    "latinName": "Phylloderma stenops",
+    "commonName": "Pale-faced Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Phylloderma_stenops_444698578.jpg/500px-Phylloderma_stenops_444698578.jpg",
+    "imageAttribution": "Carlos Henrique Russi, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 137,
+    "latinName": "Phyllostomus discolor",
+    "commonName": "Lesser Spear-nosed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Phyllostomus_discolor2b.jpg/500px-Phyllostomus_discolor2b.jpg",
+    "imageAttribution": "_Phyllostomus_discolor2.jpg: Karin Schneeberger alias Felineora\nderivative work: WolfmanSF (talk), CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 138,
+    "latinName": "Phyllostomus elongatus",
+    "commonName": "Lesser Spear-nosed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Naturalis_Biodiversity_Center_-_RMNH.MAM.12105.b_dor_-_Phyllostomus_elongatus_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.12105.b_dor_-_Phyllostomus_elongatus_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 139,
+    "latinName": "Phyllostomus hastatus",
+    "commonName": "Greater Spear-nosed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Phyllostomus_hastatus.jpg",
+    "imageAttribution": "Karin Schneeberger alias Felineora, CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 140,
+    "latinName": "Phyllostomus latifolius",
+    "commonName": "Guianan Spear-nosed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 141,
+    "latinName": "Platyrrhinus brachycephalus",
+    "commonName": "Short-headed Broad-nosed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Naturalis_Biodiversity_Center_-_RMNH.MAM.35840.a_lat_-_Platyrrhinus_brachycephalus_-_skull.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.35840.a_lat_-_Platyrrhinus_brachycephalus_-_skull.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 142,
+    "latinName": "Platyrrhinus fusciventris",
+    "commonName": "Brown-bellied broad-nosed bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 143,
+    "latinName": "Platyrrhinus helleri",
+    "commonName": "Heller's Broad-nosed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Platyrrhinus_helleri.jpg/500px-Platyrrhinus_helleri.jpg",
+    "imageAttribution": "Karin Schneeberger alias Felineora, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 144,
+    "latinName": "Platyrrhinus incarum",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 145,
+    "latinName": "Platyrrhinus infuscus",
+    "commonName": "Buffy Broad-nosed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Buffy_Broad-nosed_Bat_from_Peruvian_Amazoni.jpg/500px-Buffy_Broad-nosed_Bat_from_Peruvian_Amazoni.jpg",
+    "imageAttribution": "Guilherme Garbino, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 146,
+    "latinName": "Platyrrhinus lineatus",
+    "commonName": "White-lined Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Platyrrhinus_lineatus_456771781.jpg/500px-Platyrrhinus_lineatus_456771781.jpg",
+    "imageAttribution": "Thomaz de Carvalho Callado, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 147,
+    "latinName": "Platyrrhinus recifinus",
+    "commonName": "Recife Broad-nosed Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/RSL4735_-_Morcego.jpg_1_-_Platyrrhinus_recifinus_%283%29.jpg/500px-RSL4735_-_Morcego.jpg_1_-_Platyrrhinus_recifinus_%283%29.jpg",
+    "imageAttribution": "Rmilso76, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 148,
+    "latinName": "Promops centralis",
+    "commonName": "Big Crested Mastiff Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Promops_centralis.jpg/500px-Promops_centralis.jpg",
+    "imageAttribution": "Naturalis Biodiversity Center, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 149,
+    "latinName": "Promops nasutus",
+    "commonName": "Brown Mastiff Bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/P._nasutus.jpg/120px-P._nasutus.jpg",
+    "imageAttribution": "George Edward Dobson, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 150,
+    "latinName": "Pteronotus gymnonotus",
+    "commonName": "Big Naked-backed Bat",
+    "family": "Mormoopidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Chilonycteris_gymnonotus.jpg/500px-Chilonycteris_gymnonotus.jpg",
+    "imageAttribution": "Johann Christian Daniel von Schreber, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 151,
+    "latinName": "Pteronotus parnelli",
+    "commonName": "Parnell's mustached bat",
+    "family": "Mormoopidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 152,
+    "latinName": "Pteronotus personatus",
+    "commonName": "Wagner's Mustached Bat",
+    "family": "Mormoopidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Wagner%27s_Mustached_Bat_%28Pteronotus_personatus%29_%2838053341645%29.jpg/500px-Wagner%27s_Mustached_Bat_%28Pteronotus_personatus%29_%2838053341645%29.jpg",
+    "imageAttribution": "Bernard DUPONT from FRANCE, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  {
+    "id": 153,
+    "latinName": "Pteronotus rubiginosus",
+    "commonName": "",
+    "family": "Mormoopidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Pteronotus_rubiginosus_110180659.jpg/500px-Pteronotus_rubiginosus_110180659.jpg",
+    "imageAttribution": "Yves Bas, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 154,
+    "latinName": "Pygoderma bilabiatum",
+    "commonName": "Ipanema Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Pygoderma_bilabiatum_Bat_species_%2810.3897-zoologia.37.e36514%29_Figures_18%E2%80%9329.jpg/500px-Pygoderma_bilabiatum_Bat_species_%2810.3897-zoologia.37.e36514%29_Figures_18%E2%80%9329.jpg",
+    "imageAttribution": "Cardoso Cláudio V, Barbosa GP, Rassy FB, Rocha VJ, Moratelli R (2020) The bat fauna (Mammalia: Chiroptera) of Carlos Botelho State Park, Atlantic Forest of Southeastern Brazil, including new distribution records for the state of São Paulo. Zoologia 37: 1-32. https://doi.org/10.3897/zoologia.37.e36514, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 155,
+    "latinName": "Rhinophylla fischerae",
+    "commonName": "Fischer's Little Fruit Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 156,
+    "latinName": "Rhinophylla pumilio",
+    "commonName": "Dwarf Little Fruit Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Rhinophylla_pumilio_Brazil.jpg/500px-Rhinophylla_pumilio_Brazil.jpg",
+    "imageAttribution": "Guilherme Garbino, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 157,
+    "latinName": "Rhogeessa hussoni",
+    "commonName": "Husson's Yellow Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 158,
+    "latinName": "Rhogeessa io",
+    "commonName": "Thomas's Yellow Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Rhogeessa_io.jpg",
+    "imageAttribution": "Geoffrey Gomes, CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 159,
+    "latinName": "Rhynchonycteris naso",
+    "commonName": "Proboscis Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Rhynchonycteris.naso.jpg/500px-Rhynchonycteris.naso.jpg",
+    "imageAttribution": "Sarefo, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 160,
+    "latinName": "Saccopteryx bilineata",
+    "commonName": "Greater Sac-winged Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Sbilineata.jpg/500px-Sbilineata.jpg",
+    "imageAttribution": "Karin Schneeberger alias Felineora, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 161,
+    "latinName": "Saccopteryx canescens",
+    "commonName": "Frosted Sac-winged Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Naturalis_Biodiversity_Center_-_RMNH.MAM.12090.b_dor_-_Saccopteryx_canescens_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.12090.b_dor_-_Saccopteryx_canescens_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 162,
+    "latinName": "Saccopteryx gymnura",
+    "commonName": "Amazonian Sac-winged Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 163,
+    "latinName": "Saccopteryx leptura",
+    "commonName": "Lesser Sac-winged Bat",
+    "family": "Emballonuridae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Lesser_White-lined_Bats_-_Saccopteryx_leptura%2C_Brasso_Seco_Trinidad_october_2013JPG_2.jpg/500px-Lesser_White-lined_Bats_-_Saccopteryx_leptura%2C_Brasso_Seco_Trinidad_october_2013JPG_2.jpg",
+    "imageAttribution": "Feroze Omardeen, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+    "id": 164,
+    "latinName": "Scleronycteris ega",
+    "commonName": "Ega Long-tongued Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 165,
+    "latinName": "Sphaeronycteris toxophyllum",
+    "commonName": "Visored Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Naturalis_Biodiversity_Center_-_ZMA.MAM.1945.b_ven_-_Sphaeronycteris_toxophyllum_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_ZMA.MAM.1945.b_ven_-_Sphaeronycteris_toxophyllum_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 166,
+    "latinName": "Sturnira lilium",
+    "commonName": "Little yellow-shouldered bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sturnira_lilium_lostuxtlas2008.jpg/500px-Sturnira_lilium_lostuxtlas2008.jpg",
+    "imageAttribution": "Tobusaru, CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 167,
+    "latinName": "Sturnira magna",
+    "commonName": "De la Torre’s Yellow-shouldered Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 168,
+    "latinName": "Sturnira tildae",
+    "commonName": "Tilda's Yellow-shouldered Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sturnira_tildae_F58673_ROM_5372.JPG/500px-Sturnira_tildae_F58673_ROM_5372.JPG",
+    "imageAttribution": "Burtonlim, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 169,
+    "latinName": "Tadarida brasiliensis",
+    "commonName": "Brazilian free-tailed bat",
+    "family": "Molossidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Tadarida_brasiliensis_2.jpg/500px-Tadarida_brasiliensis_2.jpg",
+    "imageAttribution": "U.S. Fish and Wildlife Service Headquarters, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 170,
+    "latinName": "Thyroptera devivoi",
+    "commonName": "De Vivo’s Disk-winged Bat",
+    "family": "Thyropteridae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 171,
+    "latinName": "Thyroptera discifera",
+    "commonName": "Peters's Disk-winged Bat",
+    "family": "Thyropteridae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Thyroptera_discifera_skull.jpg/500px-Thyroptera_discifera_skull.jpg",
+    "imageAttribution": "Gerrit Smith Miller Jr., Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 172,
+    "latinName": "Thyroptera lavali",
+    "commonName": "LaVal’s Disk-winged Bat",
+    "family": "Thyropteridae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 173,
+    "latinName": "Thyroptera tricolor",
+    "commonName": "Spix's Disk-winged Bat",
+    "family": "Thyropteridae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Naturalis_Biodiversity_Center_-_RMNH.MAM.25037.b_ven_-_Thyroptera_tricolor_tricolor_-_skin.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.25037.b_ven_-_Thyroptera_tricolor_tricolor_-_skin.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 174,
+    "latinName": "Thyroptera wynneae",
+    "commonName": "",
+    "family": "Thyropteridae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 175,
+    "latinName": "Tonatia bidens",
+    "commonName": "Greater Round-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Naturalis_Biodiversity_Center_-_RMNH.MAM.26204.a_lat_-_Tonatia_bidens_-_skull.jpeg/500px-Naturalis_Biodiversity_Center_-_RMNH.MAM.26204.a_lat_-_Tonatia_bidens_-_skull.jpeg",
+    "imageAttribution": "Unknown, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 176,
+    "latinName": "Tonatia brasiliense",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 177,
+    "latinName": "Tonatia carrikeri",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 178,
+    "latinName": "Tonatia saurophila",
+    "commonName": "Stripe-headed Round-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Tonatia_saurophila.jpg/500px-Tonatia_saurophila.jpg",
+    "imageAttribution": "Karin Schneeberger alias Felineora, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 179,
+    "latinName": "Tonatia silvicola",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 180,
+    "latinName": "Trachops cirrhosus",
+    "commonName": "Fringe-lipped Bat.",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Trachops_cirrhosus.jpg/500px-Trachops_cirrhosus.jpg",
+    "imageAttribution": "Karin Schneeberger alias Felineora, CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 181,
+    "latinName": "Trinycteris nicefori",
+    "commonName": "Niceforo's Big-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Trinycteris_nicefori.jpg/500px-Trinycteris_nicefori.jpg",
+    "imageAttribution": "Edward Bell, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 182,
+    "latinName": "Uroderma bilobatum",
+    "commonName": "Common Tent-making Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Common_tent-making_bats.JPG/500px-Common_tent-making_bats.JPG",
+    "imageAttribution": "Charles J. Sharp, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 183,
+    "latinName": "Uroderma magnirostrum",
+    "commonName": "Brown Tent-making Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/6_Uroderma_magnirostrum.jpg/500px-6_Uroderma_magnirostrum.jpg",
+    "imageAttribution": "Guilherme Garbino, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 184,
+    "latinName": "Vampyressa bidens",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 185,
+    "latinName": "Vampyressa nymphaea",
+    "commonName": "Striped Yellow-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vampyressa_nymphae.jpg/500px-Vampyressa_nymphae.jpg",
+    "imageAttribution": "Karin Schneeberger alias Felineora, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 186,
+    "latinName": "Vampyressa pusilla",
+    "commonName": "Little Yellow-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Vampyressa_pusilla.jpg/500px-Vampyressa_pusilla.jpg",
+    "imageAttribution": "Karin Schneeberger alias Felineora, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 187,
+    "latinName": "Vampyressa thyone",
+    "commonName": "Northern Little Yellow-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Vampyressa_thyone_295485423.jpg/500px-Vampyressa_thyone_295485423.jpg",
+    "imageAttribution": "Bio.Mundi18, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 188,
+    "latinName": "Vampyriscus bidens",
+    "commonName": "Bidentate Yellow-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Vampyriscus_bidens_438610107.jpg/500px-Vampyriscus_bidens_438610107.jpg",
+    "imageAttribution": "Carlos Henrique Russi, CC0, via Wikimedia Commons"
+  },
+  {
+    "id": 189,
+    "latinName": "Vampyriscus brocki",
+    "commonName": "Brock’s Yellow-eared Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  },
+  {
+    "id": 190,
+    "latinName": "Vampyrodes caraccioli",
+    "commonName": "Great Stripe-faced Bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Vampyrodes_caraccioli_peru.jpg/500px-Vampyrodes_caraccioli_peru.jpg",
+    "imageAttribution": "Guilherme Garbino, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 191,
+    "latinName": "Vampyrum spectrum",
+    "commonName": "false bat",
+    "family": "Phyllostomidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Vampyrum_spectrum_-_Paul_Velazco_%28cropped%29_2.jpg/500px-Vampyrum_spectrum_-_Paul_Velazco_%28cropped%29_2.jpg",
+    "imageAttribution": "Marco Tschapka, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 192,
+    "latinName": "Xeronycteris vieirai",
+    "commonName": "",
+    "family": "Phyllostomidae",
+    "imageUrl": "",
+    "imageAttribution": ""
+  }
+]

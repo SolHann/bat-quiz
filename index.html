@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bat quiz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" type="text/css">
+</head>
+<body>
+
+    <a href="https://solhann.net" class="home-link" aria-label="Home" target="_blank" rel="noopener">&#x1f3e0;</a>
+    <button class="btn-toggle bat-toggle" data-toggle="dark">Dark-Mode</button>
+
+    <main class="bat-main">
+        <div class="bat-hero">
+            <h1 class="bat-title">bat quiz</h1>
+        </div>
+
+        <div class="bat-card" id="bat-card">
+            <div class="bat-image-wrapper">
+                <img id="bat-image" class="bat-image" src="" alt="Bat species photo">
+                <div class="bat-image-placeholder" id="bat-placeholder">
+                    <svg viewBox="0 0 100 60" xmlns="http://www.w3.org/2000/svg" class="bat-silhouette">
+                        <path d="M50 15 C45 5, 20 0, 0 10 C15 15, 25 20, 35 25 C30 30, 25 35, 20 45 C30 35, 40 30, 50 28 C60 30, 70 35, 80 45 C75 35, 70 30, 65 25 C75 20, 85 15, 100 10 C80 0, 55 5, 50 15Z" fill="currentColor" opacity="0.3"/>
+                    </svg>
+                    <span>loading...</span>
+                </div>
+            </div>
+            <p class="bat-attribution" id="bat-attribution"></p>
+        </div>
+
+        <div class="bat-info" id="bat-info">
+            <div class="bat-reveal-row">
+                <button class="bat-btn" id="btn-family" onclick="reveal('family')">Reveal Family</button>
+                <span class="bat-answer" id="answer-family"></span>
+            </div>
+            <div class="bat-reveal-row">
+                <button class="bat-btn" id="btn-common" onclick="reveal('common')">Reveal Common Name</button>
+                <span class="bat-answer" id="answer-common"></span>
+            </div>
+            <div class="bat-reveal-row">
+                <button class="bat-btn" id="btn-latin" onclick="reveal('latin')">Reveal Latin Name</button>
+                <span class="bat-answer bat-answer--latin" id="answer-latin"></span>
+            </div>
+        </div>
+
+        <button class="bat-btn bat-btn--next" id="btn-next" onclick="nextBat()">Next Bat</button>
+    </main>
+
+    <script src="dist/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "bat-quiz",
+  "version": "1.0.0",
+  "description": "Flashcard quiz for learning Brazilian bat species",
+  "scripts": {
+    "build": "tsc && sass styles.scss styles.css",
+    "build:ts": "tsc",
+    "build:css": "sass styles.scss styles.css",
+    "watch": "tsc --watch"
+  },
+  "keywords": [],
+  "author": "SolHann",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}
