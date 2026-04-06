@@ -8,6 +8,12 @@ interface Bat {
 }
 
 type RevealType = "family" | "common" | "latin";
+type Region = "brazil" | "uk";
+
+const DATA_FILES: Record<Region, string> = {
+  brazil: "data/bats_brazil.json",
+  uk: "data/bats_uk.json",
+};
 
 // --- Dark mode ---
 const btn = document.querySelector<HTMLButtonElement>("[data-toggle='dark']");
@@ -27,16 +33,56 @@ if (btn) {
   });
 }
 
-// --- Quiz logic ---
+// --- State ---
+let allBats: Bat[] = [];
 let bats: Bat[] = [];
 let currentIndex = 0;
+let currentRegion: Region = (localStorage.getItem("region") as Region) || "brazil";
+let hideNoImage = localStorage.getItem("hideNoImage") !== "false"; // default ON
 
+// --- Region toggle ---
+const btnBrazil = document.getElementById("btn-region-brazil") as HTMLButtonElement;
+const btnUK = document.getElementById("btn-region-uk") as HTMLButtonElement;
+
+function updateRegionButtons(): void {
+  btnBrazil.classList.toggle("btn-toggle--active", currentRegion === "brazil");
+  btnUK.classList.toggle("btn-toggle--active", currentRegion === "uk");
+}
+
+btnBrazil.addEventListener("click", () => switchRegion("brazil"));
+btnUK.addEventListener("click", () => switchRegion("uk"));
+
+function switchRegion(region: Region): void {
+  if (region === currentRegion) return;
+  currentRegion = region;
+  localStorage.setItem("region", region);
+  updateRegionButtons();
+  loadBats();
+}
+
+// --- Hide no-image toggle ---
+const toggleImages = document.getElementById("toggle-images") as HTMLInputElement;
+toggleImages.checked = hideNoImage;
+
+toggleImages.addEventListener("change", () => {
+  hideNoImage = toggleImages.checked;
+  localStorage.setItem("hideNoImage", String(hideNoImage));
+  applyFilter();
+});
+
+function applyFilter(): void {
+  bats = hideNoImage ? allBats.filter((b) => b.imageUrl) : [...allBats];
+  shuffle(bats);
+  currentIndex = 0;
+  showBat();
+}
+
+// --- Quiz logic ---
 async function loadBats(): Promise<void> {
   try {
-    const response = await fetch("data/bats.json");
-    bats = await response.json();
-    shuffle(bats);
-    showBat();
+    const response = await fetch(DATA_FILES[currentRegion]);
+    allBats = await response.json();
+    applyFilter();
   } catch (e) {
     console.error("Failed to load bat data:", e);
   }
@@ -109,4 +155,6 @@ function nextBat(): void {
   showBat();
 }
 
+// --- Init ---
+updateRegionButtons();
 loadBats();

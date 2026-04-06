@@ -1,4 +1,8 @@
 "use strict";
+const DATA_FILES = {
+    brazil: "data/bats_brazil.json",
+    uk: "data/bats_uk.json",
+};
 // --- Dark mode ---
 const btn = document.querySelector("[data-toggle='dark']");
 function applyDarkMode(isDark) {
@@ -14,15 +18,49 @@ if (btn) {
         btn.textContent = isDark ? "Light-Mode" : "Dark-Mode";
     });
 }
-// --- Quiz logic ---
+// --- State ---
+let allBats = [];
 let bats = [];
 let currentIndex = 0;
+let currentRegion = localStorage.getItem("region") || "brazil";
+let hideNoImage = localStorage.getItem("hideNoImage") !== "false"; // default ON
+// --- Region toggle ---
+const btnBrazil = document.getElementById("btn-region-brazil");
+const btnUK = document.getElementById("btn-region-uk");
+function updateRegionButtons() {
+    btnBrazil.classList.toggle("btn-toggle--active", currentRegion === "brazil");
+    btnUK.classList.toggle("btn-toggle--active", currentRegion === "uk");
+}
+btnBrazil.addEventListener("click", () => switchRegion("brazil"));
+btnUK.addEventListener("click", () => switchRegion("uk"));
+function switchRegion(region) {
+    if (region === currentRegion)
+        return;
+    currentRegion = region;
+    localStorage.setItem("region", region);
+    updateRegionButtons();
+    loadBats();
+}
+// --- Hide no-image toggle ---
+const toggleImages = document.getElementById("toggle-images");
+toggleImages.checked = hideNoImage;
+toggleImages.addEventListener("change", () => {
+    hideNoImage = toggleImages.checked;
+    localStorage.setItem("hideNoImage", String(hideNoImage));
+    applyFilter();
+});
+function applyFilter() {
+    bats = hideNoImage ? allBats.filter((b) => b.imageUrl) : [...allBats];
+    shuffle(bats);
+    currentIndex = 0;
+    showBat();
+}
+// --- Quiz logic ---
 async function loadBats() {
     try {
-        const response = await fetch("data/bats.json");
-        bats = await response.json();
-        shuffle(bats);
-        showBat();
+        const response = await fetch(DATA_FILES[currentRegion]);
+        allBats = await response.json();
+        applyFilter();
     }
     catch (e) {
         console.error("Failed to load bat data:", e);
@@ -88,4 +126,6 @@ function nextBat() {
     }
     showBat();
 }
+// --- Init ---
+updateRegionButtons();
 loadBats();

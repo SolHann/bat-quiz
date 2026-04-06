@@ -23,9 +23,9 @@ a {
 
 .btn-toggle {
   padding: 5px 10px;
-  margin: 5px 5px 7px;
   cursor: pointer;
   font-family: "Press Start 2P", sans-serif;
+  font-size: clamp(7px, 1.4vw, 10px);
   background: #fff;
   border: 2px solid #333;
   border-radius: 5px;
@@ -41,12 +41,22 @@ a {
   border-color: #aaa;
   box-shadow: 2px 3px 0px #222;
 }
+.btn-toggle--active {
+  background: #50514F;
+  color: #FFB84D;
+  border-color: #50514F;
+}
+.dark-theme .btn-toggle--active {
+  background: #FFB84D;
+  color: #50514F;
+  border-color: #FFB84D;
+}
 
 .home-link {
   position: absolute;
-  top: 12px;
-  left: 14px;
-  font-size: 30px;
+  top: 8px;
+  left: 10px;
+  font-size: 24px;
   text-decoration: none;
   z-index: 50;
   line-height: 1;
@@ -57,11 +67,12 @@ a {
   transform: scale(1.15);
 }
 
-.bat-toggle {
+.top-controls {
   position: absolute;
-  top: 10px;
-  right: 12px;
+  top: 8px;
+  right: 8px;
   z-index: 50;
+  max-width: 50%;
 }
 
 .bat-main {
@@ -71,13 +82,13 @@ a {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 48px 16px 24px;
-  gap: 16px;
+  padding: 40px 12px 16px;
+  gap: 12px;
 }
-@media (max-height: 700px) {
+@media (max-width: 500px), (max-height: 700px) {
   .bat-main {
-    padding: 40px 12px 12px;
-    gap: 10px;
+    padding: 36px 10px 8px;
+    gap: 8px;
     justify-content: flex-start;
   }
 }
@@ -88,33 +99,106 @@ a {
 
 .bat-title {
   font-family: "Press Start 2P", sans-serif;
-  font-size: clamp(1.4rem, 6vw, 3rem);
+  font-size: clamp(1.1rem, 5vw, 2.5rem);
   letter-spacing: -0.02em;
   line-height: 1.1;
-  margin-bottom: 4px;
+}
+
+.bat-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 16px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.bat-control-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bat-control-label {
+  font-family: "Press Start 2P", sans-serif;
+  font-size: clamp(7px, 1.4vw, 10px);
+}
+
+.bat-switch {
+  position: relative;
+  display: inline-block;
+  width: 36px;
+  height: 20px;
+  flex-shrink: 0;
+}
+.bat-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.bat-switch-slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background: #ccc;
+  border-radius: 20px;
+  transition: 0.2s;
+}
+.bat-switch-slider::before {
+  content: "";
+  position: absolute;
+  height: 14px;
+  width: 14px;
+  left: 3px;
+  bottom: 3px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.2s;
+}
+input:checked + .bat-switch-slider {
+  background: #50514F;
+}
+.dark-theme input:checked + .bat-switch-slider {
+  background: #FFB84D;
+}
+input:checked + .bat-switch-slider::before {
+  transform: translateX(16px);
 }
 
 .bat-card {
   border: 2px solid currentColor;
   border-radius: 4px;
-  padding: 8px;
+  padding: 6px;
   box-shadow: 4px 4px 0px currentColor;
   width: 100%;
-  max-width: 360px;
+  max-width: 340px;
   text-align: center;
+}
+@media (max-width: 380px) {
+  .bat-card {
+    padding: 4px;
+    box-shadow: 3px 3px 0px currentColor;
+  }
 }
 
 .bat-image-wrapper {
   position: relative;
   width: 100%;
   aspect-ratio: 4/3;
-  max-height: 40vh;
+  max-height: 35vh;
   overflow: hidden;
   border-radius: 2px;
   background: rgba(0, 0, 0, 0.05);
 }
 .dark-theme .bat-image-wrapper {
   background: rgba(255, 255, 255, 0.05);
+}
+@media (max-height: 600px) {
+  .bat-image-wrapper {
+    max-height: 28vh;
+  }
 }
 
 .bat-image {
@@ -134,61 +218,62 @@ a {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 8px;
 }
 .bat-image-placeholder.hidden {
   display: none;
 }
 .bat-image-placeholder span {
   font-family: "Orbitron", sans-serif;
-  font-size: 12px;
+  font-size: 11px;
   opacity: 0.5;
 }
 
 .bat-silhouette {
-  width: 80px;
+  width: 60px;
   height: auto;
 }
 
 .bat-attribution {
   font-family: "Orbitron", sans-serif;
-  font-size: 10px;
+  font-size: 9px;
   opacity: 0.5;
-  margin-top: 8px;
-  line-height: 1.4;
+  margin-top: 4px;
+  line-height: 1.3;
 }
 
 .bat-info {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
   width: 100%;
-  max-width: 360px;
+  max-width: 340px;
 }
 
 .bat-reveal-row {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
+  min-height: 28px;
 }
 
 .bat-btn {
   font-family: "Press Start 2P", sans-serif;
-  font-size: clamp(7px, 1.5vw, 10px);
-  padding: 6px 10px;
+  font-size: clamp(6px, 1.4vw, 9px);
+  padding: 5px 8px;
   cursor: pointer;
   color: currentColor;
   background: transparent;
   border: 2px solid currentColor;
   border-radius: 4px;
-  box-shadow: 3px 3px 0px currentColor;
+  box-shadow: 2px 2px 0px currentColor;
   transition: transform 0.1s, box-shadow 0.1s;
   white-space: nowrap;
   flex-shrink: 0;
 }
 .bat-btn:hover {
-  transform: translate(-2px, -2px);
-  box-shadow: 5px 5px 0px currentColor;
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px currentColor;
 }
 .bat-btn:active {
   transform: translate(2px, 2px);
@@ -201,18 +286,21 @@ a {
   box-shadow: none;
 }
 .bat-btn--next {
-  font-size: clamp(9px, 1.5vw, 12px);
-  padding: 10px 20px;
+  font-size: clamp(8px, 1.5vw, 11px);
+  padding: 8px 16px;
   width: 100%;
-  max-width: 360px;
+  max-width: 340px;
 }
 
 .bat-answer {
   font-family: "Orbitron", sans-serif;
-  font-size: clamp(11px, 2vw, 14px);
+  font-size: clamp(10px, 2vw, 13px);
   font-weight: 700;
   opacity: 0;
   transition: opacity 0.3s;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  min-width: 0;
 }
 .bat-answer.visible {
   opacity: 1;

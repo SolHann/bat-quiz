@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
 """
-Build bats.json from Wikidata + Wikimedia Commons.
+Build bats JSON from Wikidata + Wikimedia Commons.
 
-Queries Wikidata for all Chiroptera species found in Brazil,
+Queries Wikidata for Chiroptera species found in a given country,
 using P225 (taxon name) for proper Latin binomial names and
 traversing taxonomy for family classification.
 
 Usage:
-    python3 scripts/build_data.py
+    python3 scripts/build_data.py               # builds both regions
+    python3 scripts/build_data.py --region brazil
+    python3 scripts/build_data.py --region uk
 
 Output:
-    data/bats.json
+    data/bats_brazil.json / data/bats_uk.json
 """
 
+import argparse
 import json
 import re
 import time
@@ -23,21 +26,17 @@ import sys
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_DIR = os.path.dirname(SCRIPT_DIR)
-OUTPUT_PATH = os.path.join(PROJECT_DIR, "data", "bats.json")
 
 WIKIDATA_SPARQL_URL = "https://query.wikidata.org/sparql"
 COMMONS_API_URL = "https://commons.wikimedia.org/w/api.php"
 
-# Query using P225 (taxon name) for proper Latin names,
-# P171 chain for family, and multiple range properties for Brazil coverage
-SPARQL_QUERY = """
-SELECT DISTINCT ?species ?taxonName ?commonNameEN ?familyTaxonName ?image WHERE {
-  ?species wdt:P31 wd:Q16521 ;
-           wdt:P105 wd:Q7432 ;
-           wdt:P225 ?taxonName ;
-           wdt:P171+ wd:Q28425 .
-
-  # Species found in Brazil via any range property
+# Region configs: Wikidata country entity, label, range clauses
+REGIONS = {
+    "brazil": {
+        "label": "Brazilian",
+        "country_id": "Q155",
+        "output": os.path.join(PROJECT_DIR, "data", "bats_brazil.json"),
+        "range_clauses": """
   {
     ?species wdt:P183 wd:Q155 .
   } UNION {
@@ -45,22 +44,63 @@ SELECT DISTINCT ?species ?taxonName ?commonNameEN ?familyTaxonName ?image WHERE 
   } UNION {
     ?species wdt:P9714 wd:Q155 .
   } UNION {
-    # Also match species whose range includes a Brazilian state/region
     ?species wdt:P9714 ?range .
     ?range wdt:P17 wd:Q155 .
-  }
+  }""",
+        "range_clauses_simple": """
+  { ?species wdt:P183 wd:Q155 . }
+  UNION
+  { ?species wdt:P2974 wd:Q155 . }
+  UNION
+  { ?species wdt:P9714 wd:Q155 . }""",
+    },
+    "uk": {
+        "label": "British",
+        "country_id": "Q145",
+        "output": os.path.join(PROJECT_DIR, "data", "bats_uk.json"),
+        # UK has only ~17 species; Wikidata range properties are incomplete,
+        # so we use a VALUES list of known UK bat taxon names instead.
+        "known_species": True,
+    },
+}
 
-  # Get family via parent taxon chain
+# All 17 resident UK bat species
+UK_BAT_SPECIES = [
+    "Barbastella barbastellus",
+    "Eptesicus serotinus",
+    "Myotis alcathoe",
+    "Myotis bechsteinii",
+    "Myotis brandtii",
+    "Myotis daubentonii",
+    "Myotis mystacinus",
+    "Myotis nattereri",
+    "Nyctalus leisleri",
+    "Nyctalus noctula",
+    "Pipistrellus nathusii",
+    "Pipistrellus pipistrellus",
+    "Pipistrellus pygmaeus",
+    "Plecotus auritus",
+    "Plecotus austriacus",
+    "Rhinolophus ferrumequinum",
+    "Rhinolophus hipposideros",
+]
+
+UK_SPARQL_QUERY = """
+SELECT DISTINCT ?species ?taxonName ?commonNameEN ?familyTaxonName ?image WHERE {
+  VALUES ?taxonName { """ + " ".join(f'"{s}"' for s in UK_BAT_SPECIES) + """ }
+
+  ?species wdt:P31 wd:Q16521 ;
+           wdt:P105 wd:Q7432 ;
+           wdt:P225 ?taxonName .
+
   OPTIONAL {
     ?species wdt:P171+ ?family .
     ?family wdt:P105 wd:Q35409 ;
             wdt:P225 ?familyTaxonName .
   }
 
-  # Image from Wikimedia Commons
   OPTIONAL { ?species wdt:P18 ?image . }
 
-  # English common name
   OPTIONAL {
     ?species wdt:P1843 ?commonNameEN .
     FILTER(LANG(?commonNameEN) = "en")
@@ -69,28 +109,36 @@ SELECT DISTINCT ?species ?taxonName ?commonNameEN ?familyTaxonName ?image WHERE 
 ORDER BY ?taxonName
 """
 
-# Fallback: simpler query if the above times out
-SPARQL_QUERY_SIMPLE = """
-SELECT DISTINCT ?species ?taxonName ?familyTaxonName ?image WHERE {
+
+def make_sparql_query(range_clauses, include_common_name=True):
+    common_name_block = """
+  # English common name
+  OPTIONAL {
+    ?species wdt:P1843 ?commonNameEN .
+    FILTER(LANG(?commonNameEN) = "en")
+  }""" if include_common_name else ""
+
+    select_extra = " ?commonNameEN" if include_common_name else ""
+
+    return f"""
+SELECT DISTINCT ?species ?taxonName{select_extra} ?familyTaxonName ?image WHERE {{
   ?species wdt:P31 wd:Q16521 ;
            wdt:P105 wd:Q7432 ;
            wdt:P225 ?taxonName ;
            wdt:P171+ wd:Q28425 .
+{range_clauses}
 
-  { ?species wdt:P183 wd:Q155 . }
-  UNION
-  { ?species wdt:P2974 wd:Q155 . }
-  UNION
-  { ?species wdt:P9714 wd:Q155 . }
-
-  OPTIONAL {
+  # Get family via parent taxon chain
+  OPTIONAL {{
     ?species wdt:P171+ ?family .
     ?family wdt:P105 wd:Q35409 ;
             wdt:P225 ?familyTaxonName .
-  }
+  }}
 
-  OPTIONAL { ?species wdt:P18 ?image . }
-}
+  # Image from Wikimedia Commons
+  OPTIONAL {{ ?species wdt:P18 ?image . }}
+{common_name_block}
+}}
 ORDER BY ?taxonName
 """
 
@@ -187,20 +235,33 @@ def get_common_name_from_wikipedia(latin_name):
     return ""
 
 
-def main():
-    print("Querying Wikidata for Brazilian bat species...")
+def build_region(region_key):
+    """Build bat data for a single region."""
+    cfg = REGIONS[region_key]
+    output_path = cfg["output"]
+
+    print(f"Querying Wikidata for {cfg['label']} bat species...")
     print("  Using P225 (taxon name) for proper Latin binomial names")
 
-    # Try full query first
-    try:
-        result = sparql_query(SPARQL_QUERY)
+    if cfg.get("known_species"):
+        # Use known species list (e.g. UK)
+        result = sparql_query(UK_SPARQL_QUERY)
         bindings = result.get("results", {}).get("bindings", [])
-        print(f"  Full query returned {len(bindings)} results")
-    except Exception as e:
-        print(f"  Full query failed ({e}), trying simpler query...")
-        result = sparql_query(SPARQL_QUERY_SIMPLE)
-        bindings = result.get("results", {}).get("bindings", [])
-        print(f"  Simple query returned {len(bindings)} results")
+        print(f"  Known-species query returned {len(bindings)} results")
+    else:
+        # Try full query first
+        full_query = make_sparql_query(cfg["range_clauses"], include_common_name=True)
+        simple_query = make_sparql_query(cfg["range_clauses_simple"], include_common_name=False)
+
+        try:
+            result = sparql_query(full_query)
+            bindings = result.get("results", {}).get("bindings", [])
+            print(f"  Full query returned {len(bindings)} results")
+        except Exception as e:
+            print(f"  Full query failed ({e}), trying simpler query...")
+            result = sparql_query(simple_query)
+            bindings = result.get("results", {}).get("bindings", [])
+            print(f"  Simple query returned {len(bindings)} results")
 
     if not bindings:
         print("No results from Wikidata. Check query or try again later.")
@@ -230,7 +291,6 @@ def main():
                 "imageCommonsUrl": image_url,
             }
         else:
-            # Update with better data if available
             existing = species_map[uri]
             if not existing["commonName"] and common_name:
                 existing["commonName"] = common_name
@@ -286,26 +346,37 @@ def main():
         time.sleep(0.1)
 
     # Write output
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, "w", encoding="utf-8") as f:
         json.dump(bats, f, indent=2, ensure_ascii=False)
 
     # Summary
     with_common = sum(1 for b in bats if b["commonName"])
     with_family = sum(1 for b in bats if b["family"])
 
-    print(f"\nDone! Wrote {len(bats)} species to {OUTPUT_PATH}")
+    print(f"\nDone! Wrote {len(bats)} species to {output_path}")
     print(f"  With images:       {with_image}")
     print(f"  Without images:    {without_image}")
     print(f"  With common name:  {with_common}")
     print(f"  With family:       {with_family}")
 
-    # List species without images
     missing = [b["latinName"] for b in bats if not b["imageUrl"]]
     if missing:
         print(f"\nSpecies without images ({len(missing)}):")
         for name in missing:
             print(f"  - {name}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Build bat quiz data from Wikidata")
+    parser.add_argument("--region", choices=list(REGIONS.keys()),
+                        help="Region to build (default: all)")
+    args = parser.parse_args()
+
+    regions = [args.region] if args.region else list(REGIONS.keys())
+    for region in regions:
+        build_region(region)
+        print()
 
 
 if __name__ == "__main__":

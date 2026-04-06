@@ -12,11 +12,29 @@
 <body>
 
     <a href="https://solhann.net" class="home-link" aria-label="Home" target="_blank" rel="noopener">&#x1f3e0;</a>
-    <button class="btn-toggle bat-toggle" data-toggle="dark">Dark-Mode</button>
+
+    <div class="top-controls">
+        <button class="btn-toggle" data-toggle="dark">Dark-Mode</button>
+    </div>
 
     <main class="bat-main">
         <div class="bat-hero">
             <h1 class="bat-title">bat quiz</h1>
+        </div>
+
+        <div class="bat-controls">
+            <div class="bat-control-row">
+                <label class="bat-control-label">Region:</label>
+                <button class="btn-toggle btn-toggle--active" id="btn-region-brazil">Brazil</button>
+                <button class="btn-toggle" id="btn-region-uk">UK</button>
+            </div>
+            <div class="bat-control-row">
+                <label class="bat-switch">
+                    <input type="checkbox" id="toggle-images" checked>
+                    <span class="bat-switch-slider"></span>
+                </label>
+                <span class="bat-control-label">Hide bats without photos</span>
+            </div>
         </div>
 
         <div class="bat-card" id="bat-card">
@@ -34,15 +52,15 @@
 
         <div class="bat-info" id="bat-info">
             <div class="bat-reveal-row">
-                <button class="bat-btn" id="btn-family" onclick="reveal('family')">Reveal Family</button>
+                <button class="bat-btn" id="btn-family" onclick="reveal('family')">Family</button>
                 <span class="bat-answer" id="answer-family"></span>
             </div>
             <div class="bat-reveal-row">
-                <button class="bat-btn" id="btn-common" onclick="reveal('common')">Reveal Common Name</button>
+                <button class="bat-btn" id="btn-common" onclick="reveal('common')">Common</button>
                 <span class="bat-answer" id="answer-common"></span>
             </div>
             <div class="bat-reveal-row">
-                <button class="bat-btn" id="btn-latin" onclick="reveal('latin')">Reveal Latin Name</button>
+                <button class="bat-btn" id="btn-latin" onclick="reveal('latin')">Latin</button>
                 <span class="bat-answer bat-answer--latin" id="answer-latin"></span>
             </div>
         </div>

@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "latinName": "Barbastella barbastellus",
+    "commonName": "barbastelle",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Mopsfledermaus-drawing.jpg/500px-Mopsfledermaus-drawing.jpg",
+    "imageAttribution": "Unknown, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 2,
+    "latinName": "Eptesicus serotinus",
+    "commonName": "Serotine",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Eptesicus_serotinus.jpg/500px-Eptesicus_serotinus.jpg",
+    "imageAttribution": "Mnolf, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 3,
+    "latinName": "Myotis alcathoe",
+    "commonName": "Alcathoe Myotis",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Myotis_alcathoe_-_Manuel_Ruedi_-_2.JPG/500px-Myotis_alcathoe_-_Manuel_Ruedi_-_2.JPG",
+    "imageAttribution": "Manuel Ruedi (Natural History Museum of Geneva), CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 4,
+    "latinName": "Myotis bechsteinii",
+    "commonName": "Bechstein's bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Vespertilion_bechstein.jpg/500px-Vespertilion_bechstein.jpg",
+    "imageAttribution": "Parc naturel régional des Vosges du Nord, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 5,
+    "latinName": "Myotis brandtii",
+    "commonName": "Brandt's Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Myotis_brandti.jpg/500px-Myotis_brandti.jpg",
+    "imageAttribution": "Борисенко, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 6,
+    "latinName": "Myotis daubentonii",
+    "commonName": "Daubenton's bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Wasserfledermaus-drawing.jpg/500px-Wasserfledermaus-drawing.jpg",
+    "imageAttribution": "Unknown, Public domain, via Wikimedia Commons"
+  },
+  {
+    "id": 7,
+    "latinName": "Myotis mystacinus",
+    "commonName": "Whiskered Myotis",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Myotis_mystacinus.jpg/500px-Myotis_mystacinus.jpg",
+    "imageAttribution": "Unknown, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 8,
+    "latinName": "Myotis nattereri",
+    "commonName": "Natterer's bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Myotis_nattereri_%282862347369%29.jpg/500px-Myotis_nattereri_%282862347369%29.jpg",
+    "imageAttribution": "Gilles San Martin from Namur, Belgium, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  {
+    "id": 9,
+    "latinName": "Nyctalus leisleri",
+    "commonName": "Leisler's bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Nyctalus_leisleri.jpg",
+    "imageAttribution": "Manuel Werner, Nürtingen, AG Fledermausschutz Baden-Württemberg, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 10,
+    "latinName": "Nyctalus noctula",
+    "commonName": "Noctule",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nyctalus_noctula.jpg",
+    "imageAttribution": "Mnolf, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 11,
+    "latinName": "Pipistrellus nathusii",
+    "commonName": "nathusius pipistrelle",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Pipistrellus_nathusii.jpg/500px-Pipistrellus_nathusii.jpg",
+    "imageAttribution": "Mnolf, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 12,
+    "latinName": "Pipistrellus pipistrellus",
+    "commonName": "Common Pipistrelle",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Pipistrellus_pipistrellus_lateral.jpg/500px-Pipistrellus_pipistrellus_lateral.jpg",
+    "imageAttribution": "Unknown, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 13,
+    "latinName": "Pipistrellus pygmaeus",
+    "commonName": "Pygmy Pipistrelle",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Pipistrellus_pygmaeus.jpg/500px-Pipistrellus_pygmaeus.jpg",
+    "imageAttribution": "Magne Flåten, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+    "id": 14,
+    "latinName": "Plecotus auritus",
+    "commonName": "Brown Big-eared Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Plecotus_auritus_2013-2_%28cropped%29.jpg/500px-Plecotus_auritus_2013-2_%28cropped%29.jpg",
+    "imageAttribution": "Fourrure from France, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  {
+    "id": 15,
+    "latinName": "Plecotus austriacus",
+    "commonName": "Gray Big-eared Bat",
+    "family": "Vespertilionidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Plecotus_austriacus_%28cropped%29.jpg",
+    "imageAttribution": "Andrei Sakhno, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 16,
+    "latinName": "Rhinolophus ferrumequinum",
+    "commonName": "greater horseshoe bat",
+    "family": "Rhinolophidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Greater_horseshoe_bat_%28Rhinolophus_ferrumequinum%29_Hrdovicka.jpg/500px-Greater_horseshoe_bat_%28Rhinolophus_ferrumequinum%29_Hrdovicka.jpg",
+    "imageAttribution": "Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+    "id": 17,
+    "latinName": "Rhinolophus hipposideros",
+    "commonName": "lesser horseshoe bat",
+    "family": "Rhinolophidae",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Bat%2820070605%29.jpg/500px-Bat%2820070605%29.jpg",
+    "imageAttribution": "Lylambda (lylambda@gmail.com), CC BY-SA 3.0, via Wikimedia Commons"
+  }
+]
